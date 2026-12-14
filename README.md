@@ -13,13 +13,15 @@ Built with plain HTML5, CSS3 and JavaScript, with no frameworks or build step.
 
 ## Screenshots
 
-**Desktop**
-
+### Desktop
+  **Light mode**
 - ![Light mode](docs/screenshots/Desktop-Light-mode.jpg)
+  **Dark mode**
 - ![Dark mode](docs/screenshots/Desktop-Dark-mode.jpg)
+  **Arabic layou**
 - ![Arabic layout](docs/screenshots/Arabic%20layout.jpg)
 
-**Mobile**
+### Mobile
 
 - ![Mobile](docs/screenshots/Mobile.jpg)
 
