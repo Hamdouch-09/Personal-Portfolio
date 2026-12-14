@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hamdouch personal website: front-end services, projects, CV and contact."
+    />
+    <title>Hamdouch</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="icon" href="assets/img/avatar.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" data-i18n="brand">Hamdouch</a>
+
+      <nav
+        class="site-nav"
+        aria-label="Main navigation"
+        data-i18n-aria="navLabel"
+      >
+        <ul>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#cv" data-i18n="navCv">CV</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Language"
+          data-i18n-aria="langLabel"
+        >
+          <button type="button" data-lang="ar" aria-pressed="false">
+            العربية
+          </button>
+          <button type="button" data-lang="fr" aria-pressed="false">
+            Français
+          </button>
+          <button type="button" data-lang="en" aria-pressed="false">
+            English
+          </button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span id="theme-label">Dark mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="heroRole">Front-end developer</p>
+          <h1 id="hero-title" data-i18n="heroTitle">
+            Fast, elegant, responsive web experiences
+          </h1>
+          <p class="lead" data-i18n="heroText">
+            I turn ideas into clear, easy-to-use pages designed for every device
+            and every visitor.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="btnProjects"
+              >View projects</a
+            >
+            <a
+              class="btn btn-outline"
+              href="assets/cv/cv.pdf"
+              download
+              data-i18n="btnCv"
+              >Download CV (PDF)</a
+            >
+          </div>
+        </div>
+
+        <pre class="code-card" aria-hidden="true"><code>const developer = {
+  name: "Hamdouch",
+  stack: ["HTML5", "CSS3", "JavaScript"],
+  responsive: true,
+  available: true
+};</code></pre>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <h2 id="about-title" data-i18n="aboutTitle">About</h2>
+        <p class="prose" data-i18n="aboutText">
+          Front-end developer, always learning, building clean and
+          well-structured sites that work smoothly on phones and desktops.
+        </p>
+      </section>
+
+      <section id="services" class="section" aria-labelledby="services-title">
+        <h2 id="services-title" data-i18n="servicesTitle">Services</h2>
+        <ul class="rows" role="list">
+          <li>
+            <h3 data-i18n="s1Title">Simple portfolio sites</h3>
+            <p data-i18n="s1Text">
+              Personal pages and bio-link pages with a clear, fast design.
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="s2Title">Template translation and customization</h3>
+            <p data-i18n="s2Text">
+              Translating and customizing website and blog templates, with
+              right-to-left support.
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="s3Title">Layout and responsive fixes</h3>
+            <p data-i18n="s3Text">
+              Fixing layout and display problems, especially on mobile devices.
+            </p>
+          </li>
+          <li>
+            <h3 data-i18n="s4Title">Careful page coding</h3>
+            <p data-i18n="s4Text">
+              Clean, organized HTML5 and CSS3 pages that adapt to every screen.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 id="projects-title" data-i18n="projectsTitle">Projects</h2>
+        <p class="prose" data-i18n="projectsText">
+          Some work built with HTML, CSS and JavaScript.
+        </p>
+        <ul class="rows" role="list">
+          <li>
+            <h3>AUTO-Hassan</h3>
+            <p data-i18n="p1Text">
+              A responsive web project that works on every screen. Try it live.
+            </p>
+            <a
+              class="text-link"
+              href="https://hamdouch-09.github.io/AUTO-Hassan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-i18n="visit">Visit site</span
+              ><span class="sr-only" data-i18n="newTab"
+                >(opens in a new tab)</span
+              ></a
+            >
+          </li>
+          <li>
+            <h3>Book-Store</h3>
+            <p data-i18n="p2Text">
+              A bookstore interface with a responsive, easy-to-use layout.
+            </p>
+            <a
+              class="text-link"
+              href="https://hamdouch-09.github.io/Book-Store/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-i18n="visit">Visit site</span
+              ><span class="sr-only" data-i18n="newTab"
+                >(opens in a new tab)</span
+              ></a
+            >
+          </li>
+        </ul>
+      </section>
+
+      <section id="cv" class="section" aria-labelledby="cv-title">
+        <h2 id="cv-title" data-i18n="cvTitle">CV</h2>
+        <p class="prose" data-i18n="cvText">You can download my CV as a PDF.</p>
+        <h3 data-i18n="skillsTitle">Skills</h3>
+        <ul class="skills" role="list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li data-i18n="skillResponsive">Responsive design</li>
+          <li data-i18n="skillA11y">Accessibility (WCAG 2.1)</li>
+        </ul>
+        <a
+          class="btn btn-outline"
+          href="assets/cv/cv.pdf"
+          download
+          data-i18n="btnCv"
+          >Download CV (PDF)</a
+        >
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer">All rights reserved © 2026 Hamdouch</p>
+    </footer>
+
+    <script src="assets/js/locales/en.js"></script>
+    <script src="assets/js/locales/fr.js"></script>
+    <script src="assets/js/locales/ar.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
