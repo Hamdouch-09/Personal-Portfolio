@@ -25,7 +25,7 @@ Built with plain HTML5, CSS3 and JavaScript, with no frameworks or build step.
 
 - ![Mobile](docs/screenshots/Mobile.jpg)
 
-  ## Live Site
+## Live Site
 [ Personal Portfolio Live ](https://hamdouch-09.github.io/Personal-Portfolio/)
 
 ## Project structure
